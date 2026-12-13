@@ -38,29 +38,20 @@ categories:
     when:
       labels:
         - 'security'
-  - type: version-resolver
-    semver-increment: major
+  # Version bump: the highest match wins; a release without a match is a patch release
+  - type: 'version-resolver'
+    semver-increment: 'major'
     when:
       labels:
         - 'major'
         - 'breaking'
-  - type: version-resolver
-    semver-increment: minor
-    when:
-      labels:
-        - 'patch'
-        - 'documentation'
-        - 'ci'
-        - 'style'
-        - 'test'
-  - type: version-resolver
-    semver-increment: minor
+  - type: 'version-resolver'
+    semver-increment: 'minor'
     when:
       labels:
         - 'minor'
         - 'refactor'
-  - type: version-resolver
-    semver-increment: patch
+        - 'enhancement'
 change-template: '- $TITLE @$AUTHOR (#$NUMBER)'
 change-title-escapes: '\<*_&' # You can add # and @ to disable mentions, and add ` to disable code blocks.
 # Labels only from the conventional prefix in the title (enforced by pr-title-checker), so a PR
