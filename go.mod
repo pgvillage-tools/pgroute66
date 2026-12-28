@@ -12,7 +12,7 @@ require (
 	github.com/jackc/pgx/v5 v5.14.0
 	github.com/mattn/go-isatty v0.0.24
 	github.com/onsi/ginkgo/v2 v2.40.2
-	github.com/onsi/gomega v1.47.2
+	github.com/onsi/gomega v1.47.4
 	github.com/rs/zerolog v1.35.1
 	github.com/stretchr/testify v1.12.1
 )
